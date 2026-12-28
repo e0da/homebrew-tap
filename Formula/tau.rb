@@ -3,8 +3,8 @@ class Tau < Formula
 
   desc "e0da/tau flat Python monorepo tools and libraries"
   homepage "https://github.com/e0da/tau"
-  url "https://github.com/e0da/tau/releases/download/tau/v0.7.0/tau-0.1.0.tar.gz"
-  sha256 "bc53c78d9c0540a227651a48ae4ee43d9a70b50ed39c299a889df902340db8c0"
+  url "https://github.com/e0da/tau/releases/download/tau/v0.8.0/tau-0.1.0.tar.gz"
+  sha256 "ed18a5013b381fc63bf72cb1fa7570202219a1f7e744631a3308f1436d7f9c0e"
   license "MIT"
 
   depends_on "python@3.12"
